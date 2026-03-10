@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Personal Website</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link 
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" 
+        rel="stylesheet"
+    />
+</head>
+<body>
+    <div class="background-animation"></div>
+
+    <header>
+        <div class="logo">Website</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <p></p>
+            <h1>Hi, I am <span class="highlight">Charilyn E. Jagorin</span></h1>
+            <p>Student of ZPPSU</p>
+            <p></p>
+        </div>
+        <div class="hero-image">
+            <img src="chaa.jpg" alt="Fatima with laptop" />
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <img src="ja.jpg" alt="Fatima portrait" />
+        <div class="about-content">
+            <h2>About Me</h2>
+            <p>
+                "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+            </p>
+            <div class="tabs">
+                <button class="tab" data-tab="skills">Skills</button>
+                <button class="tab" data-tab="experience">Experience</button>
+                <button class="tab" data-tab="education">Education</button>
+            </div>
+    <section>
+             <div class="tab-content hidden" id="Skills">
+                <p>Skills content coming soon...</p>
+            </div>
+            <div class="tab-content hidden" id="experience">
+                <p>Experience content coming soon...</p>
+            </div>
+            <div class="tab-content hidden" id="education">
+                <p>Education content coming soon...</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <h2>My Services</h2>
+        <div class="service-cards">
+            <div class="card">
+                <i class="fas fa-code fa-3x"></i>
+                <h3>Web Design</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-crop-alt fa-3x"></i>
+                <h3>UI/UX DESIGN</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut.</p>
+            </div>
+            <div class="card">
+                <i class="fab fa-app-store-ios fa-3x"></i>
+                <h3>App Design</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="contact-info">
+            <h2>Contact Us</h2>
+            <p><i class="fas fa-paper-plane"></i> charilynjagorin@gmail.com</p>
+            <p><i class="fas fa-phone-alt"></i> 09518374285</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+           
+        </div>
+        <form action="#" class="contact-form">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <textarea placeholder="Your message" rows="6" required></textarea>
+            <button type="submit" class="submit-btn">Submit</button>
+        </form>
+    </section>
+
+    <script>
+        // Tabs functionality in About section
+        const tabs = document.querySelectorAll('.tab');
+        const tabContents = document.querySelectorAll('.tab-content');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+
+                tabContents.forEach(tc => {
+                    tc.classList.add('hidden');
+                });
+
+                const target = tab.getAttribute('data-tab');
+                document.getElementById(target).classList.remove('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
